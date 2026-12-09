@@ -10,6 +10,7 @@ class XboxState:
     AXIS_RIGHT_X = 2
     AXIS_RIGHT_Y = 3
     AXIS_LEFT_TRIGGER = 4
+    AXIS_RIGHT_TRIGGER = 5
 
     BUTTON_A = 0
     BUTTON_B = 1

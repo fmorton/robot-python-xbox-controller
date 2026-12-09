@@ -36,10 +36,10 @@ class XboxStateLinux(XboxState):
 
     def event_axis_remap(self, axis):
         if axis == 4:
-            return XboxState.BUTTON_RIGHT_BUMPER
+            return XboxState.AXIS_RIGHT_TRIGGER
 
         if axis == 5:
-            return XboxState.BUTTON_LEFT_BUMPER
+            return XboxState.AXIS_LEFT_TRIGGER
 
         return axis
 
