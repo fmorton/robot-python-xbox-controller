@@ -1,0 +1,11 @@
+Name                                                                                 Stmts   Miss  Cover   Missing
+------------------------------------------------------------------------------------------------------------------
+/Users/fmorton/GitHub/robot-python-xbox-controller/src/robot/xbox_controller.py         77      5    94%   48-50, 55, 107, 112
+/Users/fmorton/GitHub/robot-python-xbox-controller/src/robot/xbox_state.py             143     13    91%   61, 64, 67, 70, 77, 91-94, 128, 139, 148, 160, 163
+/Users/fmorton/GitHub/robot-python-xbox-controller/src/robot/xbox_state_darwin.py        3      0   100%
+/Users/fmorton/GitHub/robot-python-xbox-controller/src/robot/xbox_state_linux.py        48     37    23%   8-35, 38-44, 47-48, 51-57, 60, 63, 66-67, 70
+/Users/fmorton/GitHub/robot-python-xbox-controller/src/robot/xbox_state_windows.py      10      4    60%   6, 9, 12, 15
+test_xbox_controller.py                                                                 79      5    94%   17, 20, 43, 103, 118
+test_xbox_state.py                                                                      40      0   100%
+------------------------------------------------------------------------------------------------------------------
+TOTAL                                                                                  400     64    84%
