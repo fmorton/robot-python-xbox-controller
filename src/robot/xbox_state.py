@@ -27,6 +27,7 @@ class XboxState:
     BUTTON_BACKWARD = 12
     BUTTON_LEFT = 13
     BUTTON_RIGHT = 14
+    BUTTON_SHARE = 15
 
     def __init__(self):
         self.axis_value = [0.0, 0.0, 0.0, 0.0, -1.0, -1.0]
@@ -124,6 +125,7 @@ class XboxState:
         d["d_pad_down"] = self.button_down_milliseconds(12)
         d["d_pad_left"] = self.button_down_milliseconds(13)
         d["d_pad_right"] = self.button_down_milliseconds(14)
+        d["share_button"] = self.button_down_milliseconds(15)
 
         d["track_speeds"] = self.track_speeds(turn_sensitivity)
 
