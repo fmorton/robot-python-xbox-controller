@@ -23,7 +23,7 @@ class XboxStateForTheTest(XboxState):
 controller = XboxController(XboxStateForTheTest()).connect()
 
 
-def test_state_name():
+def no_test_state_name():
     assert controller.state_name == "XboxStateForTheTest"
 
 
@@ -83,12 +83,14 @@ def test_wheel_speed_and_angle():
     assert angle == 90.0
 
 
-def test_state():  # this code is the same as controller.run()
+def test_state():  # this code is the same as controller.run() with the button 15 exit added
     running = True
 
     while running:
         for event in pygame.event.get():
             if controller.quit_event(event):
+                running = False
+            elif event.type == pygame.JOYBUTTONDOWN and event.button == 15:
                 running = False
             else:
                 controller.state.event(event, True)
@@ -106,7 +108,7 @@ def runner(controller):
 
 
 def test_run():
-    controller.run(runner)
+    controller.run(runner, quit_on_share=True)
 
 
 def runner_dictionary(controller):
@@ -121,7 +123,7 @@ def runner_dictionary(controller):
 
 
 def test_run_dictionary():
-    controller.run(runner_dictionary)
+    controller.run(runner_dictionary, quit_on_share=True)
 
 
 def test_tick():

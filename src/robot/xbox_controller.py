@@ -54,18 +54,16 @@ class XboxController:
         if event.type == pygame.QUIT:
             return True
 
-        if event.type == pygame.JOYBUTTONDOWN:
-            if event.button == 15:
-                return True
-
         return False
 
-    def run(self, run_method, debugging=False):
+    def run(self, run_method, debugging=False, quit_on_share=False):
         running = True
 
         while running:
             for event in pygame.event.get():
                 if self.quit_event(event):
+                    return False
+                elif quit_on_share and event.type == pygame.JOYBUTTONDOWN and event.button == 15:
                     return False
                 else:
                     self.state.event(event, debugging)
